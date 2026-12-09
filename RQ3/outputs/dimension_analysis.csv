@@ -1,0 +1,13 @@
+Dimension,Model,Pun Type,Average Score,Valid Samples
+Pun Identification,Gemini,Heterographic,1.96,75
+Pun Identification,Gemini,Homographic,1.9733333333333334,75
+Pun Identification,ChatGPT,Heterographic,1.7866666666666666,75
+Pun Identification,ChatGPT,Homographic,1.96,75
+Semantic Understanding,Gemini,Heterographic,1.92,75
+Semantic Understanding,Gemini,Homographic,1.96,75
+Semantic Understanding,ChatGPT,Heterographic,1.76,75
+Semantic Understanding,ChatGPT,Homographic,1.9733333333333334,75
+Explanation Completeness,Gemini,Heterographic,1.8666666666666667,75
+Explanation Completeness,Gemini,Homographic,1.9733333333333334,75
+Explanation Completeness,ChatGPT,Heterographic,1.6666666666666667,75
+Explanation Completeness,ChatGPT,Homographic,1.945945945945946,74
