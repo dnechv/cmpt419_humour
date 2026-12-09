@@ -60,3 +60,13 @@ After the initial installation, simply activate your virtual environment and sta
 source .venv/bin/activate
 python -m streamlit run viewer.py
 ```
+
+## Running the RQ2 analysis
+
+The RQ2 analysis tests whether correct identification of the pun word is associated with stronger semantic interpretation/context and explanation completeness for Gemini and ChatGPT. It reads the completed `Dataset` sheet in `data/cmpt_491_pun_collection_final.xlsx`.
+
+```bash
+python rq2.py
+```
+
+It creates a summary table, Mann-Whitney U test results, and one primary figure in `data/rq2_figures/`.
